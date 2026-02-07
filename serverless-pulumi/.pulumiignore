@@ -1,0 +1,7 @@
+venv/
+_pycache_/
+.git/
+.pulumi/
+node_modules/
+*.zip
+*.log
